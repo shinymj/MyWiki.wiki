@@ -1,1 +1,2 @@
-In the context of AI, an "instance" refers to a specific example or case on which an AI system is tested. It is a single data point or scenario within a task or benchmark used to evaluate the system's performance. For instance, in image classification, an instance would be a single image that the AI system must classify correctly.
+In the context of AI, an "instance" refers to a specific example or case on which an AI system is tested. It is a single data point or scenario within a task or benchmark used to evaluate the system's performance. For instance, in image classification, an instance would be a single image that the AI system must classify correctly. 
+(AI-generated)
